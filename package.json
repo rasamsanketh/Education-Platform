@@ -1,0 +1,11 @@
+{
+  "name": "edtech-task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm:dev --prefix server\" \"npm:dev --prefix server/client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
